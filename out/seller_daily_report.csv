@@ -1,0 +1,4 @@
+date,seller_id,total_ads,planned_daily_budget,actual_spend,time_to_spend_50pct,time_to_exhaust,impressions_total,impressions_paid,impressions_organic,contacts_total,contacts_paid,contacts_organic,cpc
+2026-01-01,seller_A,5,172.1597813628614,67.3,,,17818,3557,14253,883,167,705,0.0762
+2026-01-01,seller_B,5,343.6032285587862,133.7,,,17818,3557,14253,883,167,705,0.1514
+2026-01-01,seller_C,5,42.86020088940859,46.7,,2026-01-01T21:59:59.999Z,17818,3557,14253,883,167,705,0.0529

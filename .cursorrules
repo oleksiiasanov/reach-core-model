@@ -1,0 +1,38 @@
+# Project Guardrails (Open Spec workflow)
+
+## Workflow
+- Always read and follow: specs/vision.md and specs/requirements.md
+- If specs are missing/empty/outdated, update them before coding.
+- Implement tasks in order from tasks/00_spec_sync.md onward.
+- Keep changes minimal and scoped to the simulator.
+
+## Tech Constraints
+- Use Node.js 18+ and TypeScript.
+- Prefer simple, robust dependencies.
+- CSV input support is mandatory. Parquet support is optional and can be deferred.
+- Avoid heavy frameworks (no NestJS, no Next.js, no DB ORMs).
+- No real DB connectivity in MVP.
+
+## Architecture Constraints
+- Keep the simulator monolithic (single runnable app) but with internal modules under src/.
+- Do not introduce microservices in this repo.
+- No networking calls in MVP (offline simulation only).
+
+## Determinism & Reproducibility
+- The simulator must be deterministic for the same seed.
+- Use a single RNG source and pass it through the engine.
+- Do not use Math.random() directly without a seeded generator.
+
+## IO & Reporting
+- Inputs come from ./data by default (CSV). Output to ./out (CSV).
+- Output schemas must match specs/requirements.md exactly.
+- Ensure headers and column names are stable.
+
+## Quality
+- Add clear comments and types.
+- Add basic runtime validation for required columns.
+- Handle floating rounding to avoid budget going below zero more than epsilon.
+
+## PR Discipline
+- Do not modify unrelated files.
+- If package.json must be updated, do it minimally and document in README.

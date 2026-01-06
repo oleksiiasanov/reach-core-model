@@ -1,0 +1,28 @@
+{
+  "name": "reach-core-model",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "simulate": "ts-node src/index.ts",
+    "demo": "ts-node src/demo.ts"
+  },
+  "devDependencies": {
+    "openspec": "^0.0.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/oleksiiasanov/reach-core-model.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/oleksiiasanov/reach-core-model/issues"
+  },
+  "homepage": "https://github.com/oleksiiasanov/reach-core-model#readme"
+}

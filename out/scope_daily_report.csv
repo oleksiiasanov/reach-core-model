@@ -1,0 +1,5 @@
+date,campaign_id,scope_type,scope_id,seller_id,category_id,daily_budget,actual_spend,exhausted,pause_minutes_total,impressions_paid,contacts_paid,avg_price
+2026-01-01,campaign_1,profile,seller_A,seller_A,fashion,172.1597813628614,67.3,false,0,1346,61,0.049999999999999996
+2026-01-01,campaign_2,profile,seller_B,seller_B,electronics,145.35148799419403,66.4,false,0,1328,61,0.05
+2026-01-01,campaign_3,profile,seller_B,seller_B,fashion,198.25174056459218,67.3,false,0,1346,61,0.049999999999999996
+2026-01-01,campaign_4,ad,ad_14,seller_C,electronics,42.86020088940859,46.7,true,0,934,43,0.05
